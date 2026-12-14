@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elders Nest | Compassionate In-Home Senior Care</title>
+  <style>
+    :root {
+      --primary: #2c5e4f;       /* Calming sage/forest green */
+      --primary-dark: #1e4237;
+      --accent: #d97742;        /* Warm terracotta */
+      --bg-light: #f9f8f6;      /* Soft warm off-white */
+      --text-dark: #2d3134;
+      --text-muted: #5c646a;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    header {
+      background-color: var(--white);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .phone-btn {
+      background-color: var(--primary);
+      color: var(--white) !important;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+
+    .phone-btn:hover {
+      background-color: var(--primary-dark);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #e8efe9 0%, #f9f8f6 100%);
+      padding: 5rem 1.5rem;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      color: var(--primary-dark);
+      line-height: 1.2;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+
+    .cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--white);
+      padding: 0.9rem 1.8rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: opacity 0.2s;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-secondary {
+      background-color: var(--white);
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      padding: 0.8rem 1.6rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+
+    /* Services Section */
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 3rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Trust / Why Us Section */
+    .trust-banner {
+      background-color: var(--primary);
+      color: var(--white);
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    .trust-banner h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .trust-banner p {
+      max-width: 650px;
+      margin: 0 auto 2rem;
+      opacity: 0.9;
+    }
+
+    /* Contact Section */
+    .contact-box {
+      background: var(--white);
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    .phone-highlight {
+      display: inline-block;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      margin: 1rem 0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222629;
+      color: #adb5bd;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Elders Nest</a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">Why Us</a>
+        <a href="tel:4802985950" class="phone-btn">Call (480) 298-5950</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Compassionate In-Home Care, Peace of Mind for Your Family</h1>
+      <p>Helping your aging loved ones live safely, comfortably, and independently in the place they call home—with trusted caregivers you can rely on.</p>
+      <div class="cta-group">
+        <a href="tel:4802985950" class="btn-primary">Call Us: (480) 298-5950</a>
+        <a href="#services" class="btn-secondary">Explore Care Options</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <h2 class="section-title">Personalized Care Tailored to Your Loved One</h2>
+    <p class="section-subtitle">Flexible support plans designed to adapt as your family's needs change.</p>
+    
+    <div class="grid">
+      <div class="card">
+        <h3>Companion & Daily Living</h3>
+        <p>Meaningful conversation, meal preparation, light housekeeping, errands, and transportation to keep daily routines smooth and joyful.</p>
+      </div>
+      <div class="card">
+        <h3>Personal Care Assistance</h3>
+        <p>Respectful, dignified help with bathing, dressing, grooming, mobility support, and medication reminders.</p>
+      </div>
+      <div class="card">
+        <h3>Respite & Specialized Care</h3>
+        <p>Reliable relief for family caregivers, plus dedicated memory care and 24/7 support for complex needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Banner -->
+  <section id="about" class="trust-banner">
+    <h2>Because Family Deserves the Very Best</h2>
+    <p>Every Elders Nest caregiver is thoroughly vetted, background-checked, and trained to treat your parents like their own family.</p>
+    <a href="tel:4802985950" class="btn-primary">Schedule a Free Care Consultation</a>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="contact-box">
+      <h2>Ready to Talk About Your Family's Needs?</h2>
+      <p>Speak directly with a care coordinator today for a free, no-obligation consultation.</p>
+      <a href="tel:4802985950" class="phone-highlight">(480) 298-5950</a>
+      <p>Available to answer your questions and help you find the right care plan.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Elders Nest. All rights reserved.</p>
+    <p style="margin-top: 0.5rem;">Call us anytime: <a href="tel:4802985950">(480) 298-5950</a></p>
+  </footer>
+
+</body>
+</html>
